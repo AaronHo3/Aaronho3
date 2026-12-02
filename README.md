@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Aaron
 
-<!--
-**AaronHo3/Aaronho3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer focused on model evaluation and validation for medical AI: checking whether a model still holds up on new patients, new hospitals, and real devices.
 
-Here are some ideas to get you started:
+Verified the deep learning atrial fibrillation and pause detection in Abbott's Assert-IQ cardiac monitor for its FDA 510(k) clearance (2025)
+Built the digital twin of the Cerezyme perfusion process for Sanofi's new Singapore manufacturing site, which caught a gassing error during start-up
+M.S. Biomedical Data Analytics, USC | B.A. Biochemistry and Molecular Biology, Boston University
+Featured projects
+Project	What it shows
+Does heart disease prediction transfer across hospitals?	External validation on 4 hospital cohorts: AUC fell from 0.879 to 0.802 on an unseen hospital. Calibration, decision curves, fairness, and conformal prediction, with CI and tests.
+Alignment errors in handwriting BCI decoding	198 controlled training runs: label identity errors were 2.4 to 10.8x more damaging than timing errors. Hypotheses fixed before running, plus a dated lab notebook.
+Bio Research Copilot	Biomedical Q&A where every sentence cites a PubMed passage, and it says so when the literature doesn't support an answer. Live demo.
+EEG seizure detection	CHB-MIT seizure classification with leave-one-patient-out validation, engineered features, and a 1D CNN.
+GutSense	Colorectal cancer screening prototype with biomarker risk scoring and RAG clinical summaries. MIT Grand Hack, 3rd place.
+Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python, PyTorch, scikit-learn, SQL, FastAPI, Streamlit, Docker, GitHub Actions, pytest, Ruff
+
+Find me
+
+aaronho.dev | LinkedIn | aaronho0218@gmail.com
+
+Open to ML engineering roles in medical AI and model evaluation (SF Bay Area, San Diego, New York).
